@@ -1,7 +1,8 @@
 # Task Log - CMSC 170 AI Project
 
 **Project:** 2D Game Map Pathfinding (Dragon Age: Origins Benchmarks)  
-**Course & Section:** CMSC 170 - EF-3L  
+**Course & Section:** CMSC 170 - EF-3L 
+**Group Name:** DAO's Solo Queue 
 **Member:** John Miles Ramos
 
 ---
